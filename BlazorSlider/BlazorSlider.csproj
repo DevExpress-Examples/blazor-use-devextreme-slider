@@ -25,6 +25,6 @@
   </Target>
   
   <ItemGroup>
-    <PackageReference Include="DevExpress.Blazor" Version="26.1.*-*" />
+    <PackageReference Include="DevExpress.Blazor" Version="26.2.*-*" />
   </ItemGroup>
 </Project>
